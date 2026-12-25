@@ -13,13 +13,13 @@
   "theme": "system",
   "cdn": "jsdmirror",
   "useRaw": true,
-  "copyFormat": "html",
+  "copyFormat": "url",
   "autoCopyAfterUpload": true,
   "useOriginalFileName": false,
   "convertToWebp": false,
   "duplicateStrategy": "rename",
   "configPath": ".img.shenzjd.com/config.json",
   "autoSync": true,
-  "lastSyncAt": "2026-12-25T03:02:58.551Z",
-  "sha": "a54e19cff200ecf5a8d2680ffb019ff7a967f481"
+  "lastSyncAt": "2026-12-25T03:08:48.129Z",
+  "sha": "6493cf286e59b791be9a429c13cdc0d231af0298"
 }
