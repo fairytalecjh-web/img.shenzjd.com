@@ -11,7 +11,7 @@
   "watermarkSize": 24,
   "watermarkPosition": "bottom-right",
   "theme": "system",
-  "cdn": "jsdmirror",
+  "cdn": "jsd-onmicrosoft",
   "useRaw": true,
   "copyFormat": "url",
   "autoCopyAfterUpload": true,
@@ -20,6 +20,6 @@
   "duplicateStrategy": "rename",
   "configPath": ".img.shenzjd.com/config.json",
   "autoSync": true,
-  "lastSyncAt": "2026-12-25T03:08:48.129Z",
-  "sha": "6493cf286e59b791be9a429c13cdc0d231af0298"
+  "lastSyncAt": "2026-12-25T03:08:57.857Z",
+  "sha": "f211e55af5c2f3f95cefce3e8646c15a123492b9"
 }
